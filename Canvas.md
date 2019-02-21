@@ -1,5 +1,8 @@
 ### `OpenWindow(title: string, width: int, height: int)`
 
+### `SetMSAA(samples: int)`
+Sets the samples to be used for anti-aliasing. 0 means no anti aliasing. Default is 4.
+
 ### `IsWindowOpen(): bool`
 
 ### `CreateRaster(scale: int)`
@@ -10,6 +13,9 @@ Sets the orthographic projection of the window. Must be called before `OpenWindo
 
 ### `DrawRect(x, y, width, height, red, green, blue)`
 Draws a rectangle to the canvas. If no custom projection is used then (0,0) is the top left of the screen and one unit is one pixel
+
+### `DrawLine(x1, y1, x2, y2, red, green, blue)`
+Draws a line from point 1 to point 2.
 
 ### `DrawRaster()`
 Draws the raster to the canvas
